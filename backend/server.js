@@ -7,7 +7,7 @@ const path = require("path");
 const Task = require("./models/Task");
 
 const app = express();
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT;
 const MONGODB_URI = process.env.MONGODB_URI || "mongodb://127.0.0.1:27017/smartstudy";
 let PYTHON_CMD = process.env.PYTHON_CMD || "python";
 
