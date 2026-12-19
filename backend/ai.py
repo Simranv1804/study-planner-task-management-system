@@ -97,7 +97,7 @@ def recommend(tasks):
             "overdueCount": 0,
             "totalEstimatedHours": 0.0,
             "engineInfo": "SmartStudy Heuristic Engine v2.0 (Urgency 50% + Importance 30% + Difficulty 20%)"
-        }
+        };
 
     ranked = []
     overdue_count = 0
