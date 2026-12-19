@@ -14,10 +14,12 @@ import {
   Clock3,
   Database,
   Flame,
+  Github,
   GraduationCap,
   Info,
   Layers,
   LayoutDashboard,
+  Linkedin,
   ListTodo,
   Moon,
   Pause,
@@ -859,10 +861,10 @@ function App() {
           </div>
 
           <div className="profile">
-            <div className="avatar">S</div>
+            <div className="avatar">SV</div>
             <div>
-              <strong>Student workspace</strong>
-              <span>Personal planner</span>
+              <strong>Simran Verma</strong>
+              <span>Project owner</span>
             </div>
             <span className="online-dot" title="MongoDB & Backend connected" />
           </div>
@@ -905,7 +907,7 @@ function App() {
                 day: "numeric"
               })}
             </span>
-            <div className="avatar top-avatar">S</div>
+            <div className="avatar top-avatar" title="Simran Verma">SV</div>
           </div>
         </header>
 
@@ -2475,7 +2477,15 @@ function App() {
         )}
 
         <footer className="page-footer">
-          Made for focused learning <span>✦</span> SmartStudy AI Heuristic Planner
+          Made by <strong>Simran Verma</strong>
+          <span>✦</span>
+          <a href="https://github.com/Simranv1804" target="_blank" rel="noreferrer" aria-label="Simran Verma on GitHub">
+            <Github size={12} /> GitHub
+          </a>
+          <span>✦</span>
+          <a href="https://www.linkedin.com/in/simran-verma-92250b283" target="_blank" rel="noreferrer" aria-label="Simran Verma on LinkedIn">
+            <Linkedin size={12} /> LinkedIn
+          </a>
         </footer>
       </main>
 

@@ -1,6 +1,10 @@
 {
   "name": "smartstudy-backend",
   "version": "1.0.0",
+  "author": {
+    "name": "Simran Verma",
+    "url": "https://github.com/Simranv1804"
+  },
   "description": "SmartStudy Express API with Python heuristic recommendations",
   "main": "server.js",
   "scripts": {

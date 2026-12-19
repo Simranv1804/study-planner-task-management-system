@@ -2,6 +2,10 @@
   "name": "smartstudy-frontend",
   "private": true,
   "version": "1.0.0",
+  "author": {
+    "name": "Simran Verma",
+    "url": "https://github.com/Simranv1804"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",

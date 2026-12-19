@@ -1,5 +1,9 @@
 # SmartStudy — AI-Powered Study Planner
 
+**Project Owner:** Simran Verma  
+**GitHub:** [Simranv1804](https://github.com/Simranv1804)  
+**LinkedIn:** [Simran Verma](https://www.linkedin.com/in/simran-verma-92250b283)
+
 An intelligent, explainable academic study management system built with **React 18 + Vite**, **Express.js**, **Local MongoDB**, and a transparent **Python heuristic AI engine**.
 
 Designed specifically for university students, coursework revision, academic project evaluations, and viva defense presentations.
